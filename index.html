@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Application Form</title>
+</head>
+
+<body bgcolor="#E4EEF8">
+  <h1><u>APPLICATION FORM</u></h1>
+  
+  <center>
+    <form action="">
+      <fieldset>
+        <legend>PERSONAL INFORMATION</legend>
+        <table width="100%">
+          <tr>
+            <td colspan="2">
+              <label>FIRST NAME:
+                <input type="text" class="fname" id="fname" size="50" required
+                  placeholder="Enter your first name" /></label>
+            </td>
+            <td colspan="2">
+              <label>LAST NAME:
+                <input type="text" class="lname" id="lname" size="50" required
+                  placeholder="Enter your last name" /></label>
+            </td>
+          </tr>
+          <tr>
+            <td>
+              <label>DATE OF BIRTH:
+                <input type="date" class="dob" id="dob" required /></label>
+            </td>
+            <td>
+              Gender:
+              <label><input type="radio" name="gender" value="male" />MALE</label>
+              <label><input type="radio" name="gender" value="female" />FEMALE</label>
+              <label><input type="radio" name="gender" value="others" />OTHERS</label>
+            </td>
+            <td>
+              <label>ADDRESS:
+                <input type="text" class="add" id="add" required placeholder="Enter your address" /></label>
+            </td>
+            <td>
+              <label>EMAIL:
+                <input type="email" class="email" id="email" required placeholder="Enter your email" /></label>
+            </td>
+          </tr>
+
+          <tr>
+            <td>
+              <label>PHONE NUMBER:
+                <input type="number" class="phone" id="phone" size="50" required
+                  placeholder="Enter your phone number" /></label>
+            </td>
+            <td>
+              <label>CNIC:
+                <input type="number" class="cnic" id="cnic" size="50" required placeholder="Enter your CNIC" /></label>
+            </td>
+            <td>
+              <label>ID :
+                <input type="number" class="id" id="id" required placeholder="Enter your ID" /></label>
+            </td>
+            <td>
+              <label>SOCIAL SECURITY NUMBER:
+                <input type="number" class="ssn" id="ssn" required placeholder="Enter your SSN" /></label>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2">
+              STATUS:
+              <label><input type="radio" name="status" value="married" />MARRIED</label>
+              <label><input type="radio" name="status" value="single" />SINGLE</label>
+              <label><input type="radio" name="status" value="divorced" />DIVORCED</label>
+              <label><input type="radio" name="status" value="others" />OTHERS</label>
+            </td>
+            <td>
+              <label>OCCUPATION:
+                <input type="text" name="occ" id="occ" required placeholder="Your Occupation" /></label>
+            </td>
+            <td>
+              RETIREE:
+              <label><input type="radio" name="retire" value="yes" />YES</label>
+              <label><input type="radio" name="retire" value="no" />NO</label>
+              <label><input type="radio" name="retire" value="others" />OTHERS</label>
+            </td>
+          </tr>
+        </table>
+      </fieldset>
+      <br />
+      <fieldset>
+        <legend>QUALIFICATION</legend>
+        <table width="100%">
+          <!-- <tr>
+                        <td >
+                            LAST QUALIFICATION:
+                            <select name="qualification" id="degree">
+                                <option value="highschool">HIGH SCHOOL</option>
+                                <option value="graduate">GRADUATE</option>
+                                <option value="masters">MASTERS</option>
+                                <option value="ph.d">Ph.D</option>
+                             </select>
+                        </td>
+
+                    </tr> -->
+          <tr>
+            <td></td>
+            <td>Examination</td>
+            <td>Year of Passing</td>
+           
+            <td size="40">Grade / Percentage %</td>
+            <td >Institute</td>
+            <td>Upload Marksheet</td>
+          </tr>
+      
+          <tr>
+            <td>
+              <input type="checkbox" name="qualification" value="matric" checked />
+            </td>
+            <td>Matric / O Level</td>
+            <td><input type="date" name="matric" id="mat-year" /></td>
+            
+            <td><input type="text"  /> </td>
+            <td><input type="text" name="matric-inst" size="50" /></td>
+            <td><input type="file" name="marksheet"></td>
+          </tr>
+          <tr>
+            <td>
+              <input type="checkbox" name="qualification" value="inter"  />
+            </td>
+            <td>Intermediate / A-Level</td>
+            <td><input type="date" name="inter" id="inter-year" /></td>
+           
+            <td><input type="text" /> </td>
+            <td><input type="text" name="inter-inst" size="50" /></td>
+            <td><input type="file" name="marksheet"></td>
+          </tr>
+          <tr>
+            <td>
+              <input type="checkbox" name="qualification" value="graduate"  />
+            </td>
+            <td>Graduate</td>
+            <td><input type="date" name="graduate" id="grad-year" /></td>
+            
+            <td><input type="text" /> </td>
+            <td><input type="text" name="grad-inst" size="50" /></td>
+            <td><input type="file" name="marksheet"></td>
+          </tr>
+          <tr>
+            <td>
+              <input type="checkbox" name="qualification" value="masters"  />
+            </td>
+            <td>Master's</td>
+            <td><input type="date" name="masters" id="master-year" /></td>
+           
+            <td><input type="text" /> </td>
+            <td><input type="text" name="master-inst" size="50" /></td>
+            <td><input type="file" name="marksheet"></td>
+          </tr>
+          <tr>
+            <td>
+              <input type="checkbox" name="qualification" value="others"  />
+            </td>
+            <td>Others (specify)</td>
+            <td><input type="date" name="others" id="oth-year" /></td>
+            <td><input type="text" /> </td>
+            <td><input type="text" name="oth-inst" size="50" /></td>
+            <td><input type="file" name="marksheet"></td>
+          </tr>
+          <tr>
+            <td colspan="4">Select Your Status: <label ><input type="radio" name="studystatus" value="completed" checked>Completed</label>
+            <label ><input type="radio" name="studystatus" value="progress" >In Progress</label>
+            <label><input type="radio" name="studystatus" value="not-started" >Not Started</label>
+          </td>
+          
+            <td colspan="2"> Preferred Study Field (choose One): 
+              <label ><input type="radio" name="studyfield" value="science">SCIENCE</label>
+              <label ><input type="radio" name="studyfield" value="Commerce">COMMERCE</label>
+              <label ><input type="radio" name="studyfield" value="arts">ARTS</label>
+              <label ><input type="radio" name="studyfield" value="Technical">Technical</label>
+              
+            </td>
+           </tr>
+          </table>
+        </fieldset>
+           
+         <fieldset>
+          <legend>DOCUMENT SUBMISSION</legend>
+          <table width="80%">
+            <tr>
+              <td colspan="2">COVER LETTER (type or paste below): <br><textarea name="coverletter" id="cletter" rows="7" cols="150"></textarea></td>
+            </tr>
+            <tr>
+              <td>Upload your Resume: <input type="file" name="resume"></td>
+              <td>upload your Picture: <input type="file" name="picture" id="pic"></td>
+            </tr>
+          </table>
+          </fieldset>
+          <center>
+            <p><em>Please review your form before submitting</em></p>
+            <input type="submit" name="submit" value="Submit Application">
+            <input type="reset" name="reset" value="Reset Form">
+          </center>
+           
+       
+    </form>
+
+  </center>
+  
+</body>
+
+</html>
